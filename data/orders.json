@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "status": "Pendiente",
+    "items": [
+      {
+        "drinkId": 1,
+        "name": "Caramel Macchiato",
+        "quantity": 2,
+        "customizations": [
+          "with milk"
+        ],
+        "price": 9
+      },
+      {
+        "drinkId": 2,
+        "name": "Latte",
+        "quantity": 1,
+        "customizations": [
+          "without milk"
+        ],
+        "price": 3.5
+      }
+    ],
+    "total": 12.5
+  },
+  {
+    "id": 2,
+    "status": "Pendiente",
+    "items": [
+      {
+        "drinkId": 3,
+        "name": "Espresso",
+        "quantity": 2,
+        "customizations": [
+          "with milk"
+        ],
+        "price": 4
+      },
+      {
+        "drinkId": 4,
+        "name": "Cappuccino",
+        "quantity": 1,
+        "customizations": [
+          "without milk"
+        ],
+        "price": 3.8
+      }
+    ],
+    "total": 7.8
+  }
+]
